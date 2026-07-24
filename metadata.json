@@ -1,0 +1,6 @@
+{
+  "name": "Utilix",
+  "description": "Free Online Tools That Just Work. A professional, highly scalable utility platform featuring premium design, global search, and clean developer and text tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
